@@ -1,0 +1,6 @@
+Hostname,IP,Location
+Switch01,192.168.1.10,Rack A1
+Switch02,192.168.1.11,Rack A2
+Router01,192.168.1.1,Core
+Firewall01,192.168.1.254,Edge
+Server01,192.168.1.100,Rack B5

@@ -1,0 +1,20 @@
+[
+    {
+        "hostname": "SW-Core-01",
+        "ip": "10.1.1.10",
+        "vendor": "Cisco",
+        "status": "Online"
+    },
+    {
+        "hostname": "RTR-Edge-01",
+        "ip": "10.1.1.1",
+        "vendor": "Juniper",
+        "status": "Offline"
+    },
+    {
+        "hostname": "FW-Primary",
+        "ip": "10.1.1.254",
+        "vendor": "Palo Alto",
+        "status": "Online"
+    }
+]

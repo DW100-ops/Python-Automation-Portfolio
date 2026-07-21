@@ -1,0 +1,9 @@
+INFO: Switch01 boot complete
+INFO: Interface Gi0/1 up
+INFO: Interface Gi0/2 up
+WARNING: High CPU detected
+INFO: Interface Gi0/3 down
+ERROR: Failed authentication attempt
+INFO: Interface Gi0/4 up
+ERROR: Configuration checksum failed
+INFO: Backup completed
